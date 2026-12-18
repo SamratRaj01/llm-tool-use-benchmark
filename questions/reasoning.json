@@ -1,0 +1,307 @@
+[
+  {
+    "id": "r01",
+    "category": "reasoning",
+    "type": "text",
+    "prompt": "Anna, Ben, Carla and David ran a race with no ties. Carla finished before Ben. David finished after Ben. Anna finished before Carla. Who finished third?",
+    "answers": [
+      "Ben"
+    ],
+    "choices": [
+      "Anna",
+      "Ben",
+      "Carla",
+      "David"
+    ]
+  },
+  {
+    "id": "r02",
+    "category": "reasoning",
+    "type": "text",
+    "prompt": "Five people stand in a queue: Emma, Frank, Grace, Henry and Iris. Grace is first. Iris is directly behind Emma. Henry is somewhere behind Iris. Frank is last. Who is second in the queue?",
+    "answers": [
+      "Emma"
+    ],
+    "choices": [
+      "Emma",
+      "Frank",
+      "Grace",
+      "Henry",
+      "Iris"
+    ]
+  },
+  {
+    "id": "r03",
+    "category": "reasoning",
+    "type": "text",
+    "prompt": "Jack, Kate, Leo, Mia and Nora are ranked by height, all different. Mia is taller than Jack but shorter than Leo. Kate is shorter than Jack. Nora is taller than Leo. Who is in the middle of the ranking?",
+    "answers": [
+      "Mia"
+    ],
+    "choices": [
+      "Jack",
+      "Kate",
+      "Leo",
+      "Mia",
+      "Nora"
+    ]
+  },
+  {
+    "id": "r04",
+    "category": "reasoning",
+    "type": "text",
+    "prompt": "Four books stand side by side on a shelf: red, blue, green and yellow. The red book is immediately left of the blue book. The green book is at the far right. The yellow book is not next to the green book. Which book is at the far left?",
+    "answers": [
+      "yellow"
+    ],
+    "choices": [
+      "red",
+      "blue",
+      "green",
+      "yellow"
+    ]
+  },
+  {
+    "id": "r05",
+    "category": "reasoning",
+    "type": "text",
+    "prompt": "Omar, Paula, Quinn, Rosa and Sam each gave one talk, one after another. Paula spoke immediately after Sam. Rosa spoke before Sam. Omar spoke last. Quinn spoke first. Who spoke third?",
+    "answers": [
+      "Sam"
+    ],
+    "choices": [
+      "Omar",
+      "Paula",
+      "Quinn",
+      "Rosa",
+      "Sam"
+    ]
+  },
+  {
+    "id": "r06",
+    "category": "reasoning",
+    "type": "text",
+    "prompt": "Tom, Uma, Vera, Will and Xena sit in a row of five seats. Vera is in the middle seat. Tom is immediately left of Uma. Will is immediately right of Vera. Who sits in the rightmost seat?",
+    "answers": [
+      "Xena"
+    ],
+    "choices": [
+      "Tom",
+      "Uma",
+      "Vera",
+      "Will",
+      "Xena"
+    ]
+  },
+  {
+    "id": "r07",
+    "category": "reasoning",
+    "type": "text",
+    "prompt": "Six runners, Amy, Bob, Cleo, Dan, Eve and Finn, finished a race with no ties. Dan finished immediately before Amy. Cleo finished second. Finn finished after Amy. Bob finished before Cleo. Eve finished last. Who finished fourth?",
+    "answers": [
+      "Amy"
+    ],
+    "choices": [
+      "Amy",
+      "Bob",
+      "Cleo",
+      "Dan",
+      "Eve",
+      "Finn"
+    ]
+  },
+  {
+    "id": "r08",
+    "category": "reasoning",
+    "type": "text",
+    "prompt": "Gina, Hugo, Ivy, Jonas, Kira and Liam live on floors 1 to 6, one per floor, with floor 1 at the bottom. Ivy lives on floor 4. Hugo lives directly below Ivy. Gina lives above Ivy. Kira lives directly above Gina. Liam lives lower than Jonas. Who lives on floor 2?",
+    "answers": [
+      "Jonas"
+    ],
+    "choices": [
+      "Gina",
+      "Hugo",
+      "Ivy",
+      "Jonas",
+      "Kira",
+      "Liam"
+    ]
+  },
+  {
+    "id": "r09",
+    "category": "reasoning",
+    "type": "text",
+    "prompt": "Alice, Boris and Chloe each own a different pet: a cat, a dog or a parrot. Alice does not own the cat. Boris owns the parrot. Which pet does Alice own?",
+    "answers": [
+      "dog"
+    ],
+    "choices": [
+      "cat",
+      "dog",
+      "parrot"
+    ]
+  },
+  {
+    "id": "r10",
+    "category": "reasoning",
+    "type": "text",
+    "prompt": "Dina, Eli, Faye and Gus each ordered a different drink: tea, coffee, juice or water. Dina did not order tea or coffee. Eli ordered juice. Gus did not order coffee. Who ordered coffee?",
+    "answers": [
+      "Faye"
+    ],
+    "choices": [
+      "Dina",
+      "Eli",
+      "Faye",
+      "Gus"
+    ]
+  },
+  {
+    "id": "r11",
+    "category": "reasoning",
+    "type": "text",
+    "prompt": "Hana, Igor, Jade and Karl each drive a car of a different colour: red, blue, green or white. Hana's car is neither red nor blue. Igor's car is neither green nor red. Jade's car is white. Karl's car is not blue. What colour is Karl's car?",
+    "answers": [
+      "red"
+    ],
+    "choices": [
+      "red",
+      "blue",
+      "green",
+      "white"
+    ]
+  },
+  {
+    "id": "r12",
+    "category": "reasoning",
+    "type": "text",
+    "prompt": "Lena, Max, Nina and Otto each play a different instrument: piano, violin, drums or flute. Max plays neither the piano nor the flute. Nina plays the violin. Lena does not play the piano. Who plays the piano?",
+    "answers": [
+      "Otto"
+    ],
+    "choices": [
+      "Lena",
+      "Max",
+      "Nina",
+      "Otto"
+    ]
+  },
+  {
+    "id": "r13",
+    "category": "reasoning",
+    "type": "text",
+    "prompt": "Petra, Ravi, Sofia and Theo each work exactly one day, all different, from Monday to Thursday. Petra works the day after Ravi. Sofia works on Thursday. Theo does not work on Wednesday. On which day does Petra work?",
+    "answers": [
+      "Wednesday"
+    ],
+    "choices": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ]
+  },
+  {
+    "id": "r14",
+    "category": "reasoning",
+    "type": "text",
+    "prompt": "Ursula, Victor, Wendy, Yusuf and Zoe each visited a different city: Paris, Rome, Oslo, Cairo or Lima. Ursula visited Oslo. Victor visited neither Paris nor Rome. Wendy visited Lima. Zoe did not visit Rome. Who visited Rome?",
+    "answers": [
+      "Yusuf"
+    ],
+    "choices": [
+      "Ursula",
+      "Victor",
+      "Wendy",
+      "Yusuf",
+      "Zoe"
+    ]
+  },
+  {
+    "id": "r15",
+    "category": "reasoning",
+    "type": "text",
+    "prompt": "One of Adam, Bella and Carl broke a vase. Adam says: 'Bella did it.' Bella says: 'I did not do it.' Carl says: 'I did not do it.' Exactly one of the three statements is true. Who broke the vase?",
+    "answers": [
+      "Carl"
+    ],
+    "choices": [
+      "Adam",
+      "Bella",
+      "Carl"
+    ]
+  },
+  {
+    "id": "r16",
+    "category": "reasoning",
+    "type": "text",
+    "prompt": "One of Dora, Evan and Fiona ate the cake. Dora says: 'Evan ate it.' Evan says: 'Fiona ate it.' Fiona says: 'I did not eat it.' Exactly two of the three statements are true. Who ate the cake?",
+    "answers": [
+      "Evan"
+    ],
+    "choices": [
+      "Dora",
+      "Evan",
+      "Fiona"
+    ]
+  },
+  {
+    "id": "r17",
+    "category": "reasoning",
+    "type": "text",
+    "prompt": "One of Greg, Holly, Ian and Julia took the key. Greg says: 'It was Holly.' Holly says: 'It was Julia.' Ian says: 'It was not me.' Julia says: 'Holly is lying.' Exactly one of the four statements is true. Who took the key?",
+    "answers": [
+      "Ian"
+    ],
+    "choices": [
+      "Greg",
+      "Holly",
+      "Ian",
+      "Julia"
+    ]
+  },
+  {
+    "id": "r18",
+    "category": "reasoning",
+    "type": "text",
+    "prompt": "One of Kevin, Laura, Mark and Nadia left the door open. Kevin says: 'It was Laura or Mark.' Laura says: 'It was Nadia.' Mark says: 'It was not me.' Nadia says: 'It was not me.' Exactly one of the four statements is false. Who left the door open?",
+    "answers": [
+      "Laura"
+    ],
+    "choices": [
+      "Kevin",
+      "Laura",
+      "Mark",
+      "Nadia"
+    ]
+  },
+  {
+    "id": "r19",
+    "category": "reasoning",
+    "type": "text",
+    "prompt": "A prize is hidden in one of three boxes: gold, silver or bronze. The gold box says: 'The prize is in this box.' The silver box says: 'The prize is not in this box.' The bronze box says: 'The prize is not in the gold box.' Exactly one of the three labels is true. Which box holds the prize?",
+    "answers": [
+      "silver"
+    ],
+    "choices": [
+      "gold",
+      "silver",
+      "bronze"
+    ]
+  },
+  {
+    "id": "r20",
+    "category": "reasoning",
+    "type": "text",
+    "prompt": "One of Oscar, Pia, Rita and Stan won a raffle. Oscar says: 'Pia won.' Pia says: 'Rita won.' Rita says: 'Pia is lying.' Stan says: 'I did not win.' Exactly one of the four statements is true. Who won the raffle?",
+    "answers": [
+      "Stan"
+    ],
+    "choices": [
+      "Oscar",
+      "Pia",
+      "Rita",
+      "Stan"
+    ]
+  }
+]

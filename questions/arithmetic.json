@@ -1,0 +1,202 @@
+[
+  {
+    "id": "a01",
+    "category": "arithmetic",
+    "level": 1,
+    "prompt": "What is 52 * 30?",
+    "type": "number",
+    "answers": [
+      "1560"
+    ]
+  },
+  {
+    "id": "a02",
+    "category": "arithmetic",
+    "level": 1,
+    "prompt": "What is 61 * 94?",
+    "type": "number",
+    "answers": [
+      "5734"
+    ]
+  },
+  {
+    "id": "a03",
+    "category": "arithmetic",
+    "level": 1,
+    "prompt": "What is 17 * 20?",
+    "type": "number",
+    "answers": [
+      "340"
+    ]
+  },
+  {
+    "id": "a04",
+    "category": "arithmetic",
+    "level": 1,
+    "prompt": "What is 79 * 23?",
+    "type": "number",
+    "answers": [
+      "1817"
+    ]
+  },
+  {
+    "id": "a05",
+    "category": "arithmetic",
+    "level": 2,
+    "prompt": "What is 475 * 85 + 160?",
+    "type": "number",
+    "answers": [
+      "40535"
+    ]
+  },
+  {
+    "id": "a06",
+    "category": "arithmetic",
+    "level": 2,
+    "prompt": "What is 620 * 38 + 139?",
+    "type": "number",
+    "answers": [
+      "23699"
+    ]
+  },
+  {
+    "id": "a07",
+    "category": "arithmetic",
+    "level": 2,
+    "prompt": "What is 189 * 66 + 529?",
+    "type": "number",
+    "answers": [
+      "13003"
+    ]
+  },
+  {
+    "id": "a08",
+    "category": "arithmetic",
+    "level": 2,
+    "prompt": "What is 172 * 41 + 193?",
+    "type": "number",
+    "answers": [
+      "7245"
+    ]
+  },
+  {
+    "id": "a09",
+    "category": "arithmetic",
+    "level": 3,
+    "prompt": "What is 665 * 535 - 1969?",
+    "type": "number",
+    "answers": [
+      "353806"
+    ]
+  },
+  {
+    "id": "a10",
+    "category": "arithmetic",
+    "level": 3,
+    "prompt": "What is 947 * 680 - 3029?",
+    "type": "number",
+    "answers": [
+      "640931"
+    ]
+  },
+  {
+    "id": "a11",
+    "category": "arithmetic",
+    "level": 3,
+    "prompt": "What is 329 * 746 - 2014?",
+    "type": "number",
+    "answers": [
+      "243420"
+    ]
+  },
+  {
+    "id": "a12",
+    "category": "arithmetic",
+    "level": 3,
+    "prompt": "What is 691 * 700 - 7500?",
+    "type": "number",
+    "answers": [
+      "476200"
+    ]
+  },
+  {
+    "id": "a13",
+    "category": "arithmetic",
+    "level": 4,
+    "prompt": "What is 1813 * 4623?",
+    "type": "number",
+    "answers": [
+      "8381499"
+    ]
+  },
+  {
+    "id": "a14",
+    "category": "arithmetic",
+    "level": 4,
+    "prompt": "What is 1764 * 3182?",
+    "type": "number",
+    "answers": [
+      "5613048"
+    ]
+  },
+  {
+    "id": "a15",
+    "category": "arithmetic",
+    "level": 4,
+    "prompt": "What is 5745 * 7868?",
+    "type": "number",
+    "answers": [
+      "45201660"
+    ]
+  },
+  {
+    "id": "a16",
+    "category": "arithmetic",
+    "level": 4,
+    "prompt": "What is 3364 * 9859?",
+    "type": "number",
+    "answers": [
+      "33165676"
+    ]
+  },
+  {
+    "id": "a17",
+    "category": "arithmetic",
+    "level": 5,
+    "prompt": "What is (25440 + 6055) * 82.32 - 86232?",
+    "type": "number",
+    "answers": [
+      "2506436.4"
+    ]
+  },
+  {
+    "id": "a18",
+    "category": "arithmetic",
+    "level": 5,
+    "prompt": "What is (84869 + 4079) * 58.29 - 18230?",
+    "type": "number",
+    "answers": [
+      "5166548.92"
+    ]
+  },
+  {
+    "id": "a19",
+    "category": "arithmetic",
+    "level": 5,
+    "prompt": "What is (83973 + 1977) * 90.48 - 99182?",
+    "type": "number",
+    "answers": [
+      "7677574"
+    ]
+  },
+  {
+    "id": "a20",
+    "category": "arithmetic",
+    "level": 5,
+    "prompt": "What is (79694 + 8006) * 51.88 - 57394?",
+    "type": "number",
+    "answers": [
+      "4492482"
+    ]
+  }
+]

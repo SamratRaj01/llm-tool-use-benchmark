@@ -1,0 +1,257 @@
+[
+  {
+    "id": "l01",
+    "category": "lookup",
+    "level": "known",
+    "prompt": "In what year did the Forth Bridge open?",
+    "type": "text",
+    "answers": [
+      "1890"
+    ],
+    "evidence": "it was opened on 4 March 1890",
+    "document": "Forth Bridge"
+  },
+  {
+    "id": "l02",
+    "category": "lookup",
+    "level": "known",
+    "prompt": "Which chemical element did Marie Curie name after her native country?",
+    "type": "text",
+    "answers": [
+      "polonium"
+    ],
+    "evidence": "She named the first chemical element she and Pierre discovered polonium",
+    "document": "Marie Curie"
+  },
+  {
+    "id": "l03",
+    "category": "lookup",
+    "level": "known",
+    "prompt": "Which aircraft carrier recovered the Apollo 11 crew?",
+    "type": "text",
+    "answers": [
+      "Hornet"
+    ],
+    "evidence": "Hornet",
+    "document": "Apollo 11"
+  },
+  {
+    "id": "l04",
+    "category": "lookup",
+    "level": "known",
+    "prompt": "What is the maximum depth of Lake Baikal in metres?",
+    "type": "text",
+    "answers": [
+      "1642"
+    ],
+    "evidence": "maximum depth of 1,642 metres",
+    "document": "Lake Baikal"
+  },
+  {
+    "id": "l05",
+    "category": "lookup",
+    "level": "known",
+    "prompt": "What was the surname of the two brothers who first isolated tungsten as a metal?",
+    "type": "text",
+    "answers": [
+      "Elhuyar",
+      "de Elhuyar",
+      "Delhuyar"
+    ],
+    "evidence": "Elhuyar",
+    "document": "Tungsten"
+  },
+  {
+    "id": "l06",
+    "category": "lookup",
+    "level": "known",
+    "prompt": "Which 1667 treaty led to the Dutch keeping Suriname while the English kept New Amsterdam?",
+    "type": "text",
+    "answers": [
+      "Breda"
+    ],
+    "evidence": "negotiations leading to the Treaty of Breda",
+    "document": "Suriname"
+  },
+  {
+    "id": "l07",
+    "category": "lookup",
+    "level": "known",
+    "prompt": "What copper-rich protein transports oxygen in octopus blood?",
+    "type": "text",
+    "answers": [
+      "haemocyanin",
+      "hemocyanin"
+    ],
+    "evidence": "copper-rich protein haemocyanin",
+    "document": "Octopus"
+  },
+  {
+    "id": "l08",
+    "category": "lookup",
+    "level": "known",
+    "prompt": "Who reached the highest summit of Kilimanjaro in 1889?",
+    "type": "text",
+    "answers": [
+      "Hans Meyer",
+      "Meyer"
+    ],
+    "evidence": "Hans Meyer reached",
+    "document": "Mount Kilimanjaro"
+  },
+  {
+    "id": "l09",
+    "category": "lookup",
+    "level": "known",
+    "prompt": "What is the highest mountain in Bhutan?",
+    "type": "text",
+    "answers": [
+      "Gangkhar Puensum",
+      "Gangkar Puensum",
+      "Kangkar Puensum"
+    ],
+    "evidence": "highest unclimbed mountain in the world",
+    "document": "Bhutan"
+  },
+  {
+    "id": "l10",
+    "category": "lookup",
+    "level": "known",
+    "prompt": "Who was the chief engineer of the Golden Gate Bridge?",
+    "type": "text",
+    "answers": [
+      "Joseph Strauss",
+      "Strauss"
+    ],
+    "evidence": "chief engineer",
+    "document": "Golden Gate Bridge"
+  },
+  {
+    "id": "l11",
+    "category": "lookup",
+    "level": "obscure",
+    "prompt": "Which company supplied about 4,200 tonnes of rivets for the Forth Bridge?",
+    "type": "text",
+    "answers": [
+      "Clyde Rivet Company",
+      "Clyde Rivet"
+    ],
+    "evidence": "Clyde Rivet Company of Glasgow",
+    "document": "Forth Bridge"
+  },
+  {
+    "id": "l12",
+    "category": "lookup",
+    "level": "obscure",
+    "prompt": "Which Denver artist was hired to design the decoration of the walls and floors of Hoover Dam?",
+    "type": "text",
+    "answers": [
+      "Allen Tupper True",
+      "Allen True"
+    ],
+    "evidence": "Denver artist Allen Tupper True was hired",
+    "document": "Hoover Dam"
+  },
+  {
+    "id": "l13",
+    "category": "lookup",
+    "level": "obscure",
+    "prompt": "What is the overall length of the Akashi Kaikyo Bridge in metres?",
+    "type": "text",
+    "answers": [
+      "3911"
+    ],
+    "evidence": "The bridge is 3,911 m",
+    "document": "Akashi Kaikyo Bridge"
+  },
+  {
+    "id": "l14",
+    "category": "lookup",
+    "level": "obscure",
+    "prompt": "For how many minutes in total did the Venera 7 probe transmit information to Earth?",
+    "type": "text",
+    "answers": [
+      "53"
+    ],
+    "evidence": "transmitted information to Earth for 53 minutes",
+    "document": "Venera 7"
+  },
+  {
+    "id": "l15",
+    "category": "lookup",
+    "level": "obscure",
+    "prompt": "Which French army officer found the Rosetta Stone in July 1799?",
+    "type": "text",
+    "answers": [
+      "Pierre-François Bouchard",
+      "Pierre-Francois Bouchard",
+      "Bouchard"
+    ],
+    "evidence": "French army officer Pierre-François Bouchard",
+    "document": "Rosetta Stone"
+  },
+  {
+    "id": "l16",
+    "category": "lookup",
+    "level": "obscure",
+    "prompt": "How many proteins does the axolotl genome encode?",
+    "type": "text",
+    "answers": [
+      "23251"
+    ],
+    "evidence": "number of proteins (23,251",
+    "document": "Axolotl"
+  },
+  {
+    "id": "l17",
+    "category": "lookup",
+    "level": "obscure",
+    "prompt": "What is the length in metres of the longest blue whale ever scientifically measured?",
+    "type": "text",
+    "answers": [
+      "29.9"
+    ],
+    "evidence": "it measured 29.9 m",
+    "document": "Blue whale"
+  },
+  {
+    "id": "l18",
+    "category": "lookup",
+    "level": "obscure",
+    "prompt": "Which major led the Atlantic Division during construction of the Panama Canal under Goethals?",
+    "type": "text",
+    "answers": [
+      "William L. Sibert",
+      "William Sibert",
+      "Sibert"
+    ],
+    "evidence": "The Atlantic Division, under Major William L. Sibert",
+    "document": "Panama Canal"
+  },
+  {
+    "id": "l19",
+    "category": "lookup",
+    "level": "obscure",
+    "prompt": "How long is the Kok-Aral Dam in kilometres?",
+    "type": "text",
+    "answers": [
+      "13"
+    ],
+    "evidence": "The Kok-Aral Dam is 13 kilometres",
+    "document": "Aral Sea"
+  },
+  {
+    "id": "l20",
+    "category": "lookup",
+    "level": "obscure",
+    "prompt": "In which village was Dmitri Mendeleev born?",
+    "type": "text",
+    "answers": [
+      "Verkhnie Aremzyani",
+      "Verkhniye Aremzyani",
+      "Verhnie Aremzyani"
+    ],
+    "evidence": "born in the village of Verkhnie Aremzyani",
+    "document": "Dmitri Mendeleev"
+  }
+]
